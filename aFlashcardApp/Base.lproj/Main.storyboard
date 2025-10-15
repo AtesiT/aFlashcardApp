@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <document type="com.apple.InterfaceBuilder3.CocoaTouch.Storyboard.XIB" version="3.0" toolsVersion="24128" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES" initialViewController="BZ6-Yj-XKC">
-    <device id="retina6_12" orientation="portrait" appearance="light"/>
+    <device id="retina4_0" orientation="portrait" appearance="light"/>
     <dependencies>
         <deployment identifier="iOS"/>
         <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="24063"/>
@@ -12,25 +12,70 @@
         <!--Item-->
         <scene sceneID="tne-QT-ifu">
             <objects>
-                <viewController id="BYZ-38-t0r" customClass="ViewController" customModule="aFlashcardApp" customModuleProvider="target" sceneMemberID="viewController">
+                <viewController id="BYZ-38-t0r" customClass="FirstViewController" customModule="aFlashcardApp" customModuleProvider="target" sceneMemberID="viewController">
                     <view key="view" contentMode="scaleToFill" id="8bC-Xf-vdC">
-                        <rect key="frame" x="0.0" y="0.0" width="393" height="793"/>
+                        <rect key="frame" x="0.0" y="0.0" width="320" height="558"/>
                         <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" alignment="center" spacing="91" translatesAutoresizingMaskIntoConstraints="NO" id="cc5-n6-roD">
+                                <rect key="frame" x="61" y="206" width="198" height="146"/>
+                                <subviews>
+                                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="word" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="azo-w8-xOP">
+                                        <rect key="frame" x="80" y="0.0" width="38" height="20.5"/>
+                                        <fontDescription key="fontDescription" type="system" pointSize="17"/>
+                                        <nil key="textColor"/>
+                                        <nil key="highlightedColor"/>
+                                    </label>
+                                    <stackView opaque="NO" contentMode="scaleToFill" distribution="fillProportionally" spacing="8" translatesAutoresizingMaskIntoConstraints="NO" id="b4b-6Z-sqc">
+                                        <rect key="frame" x="0.0" y="111.5" width="198" height="34.5"/>
+                                        <subviews>
+                                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="sNS-E9-FEe">
+                                                <rect key="frame" x="0.0" y="0.0" width="117" height="34.5"/>
+                                                <state key="normal" title="Button"/>
+                                                <buttonConfiguration key="configuration" style="plain" title="I don't know">
+                                                    <color key="baseForegroundColor" systemColor="systemRedColor"/>
+                                                </buttonConfiguration>
+                                                <connections>
+                                                    <action selector="cancelButtonAction" destination="BYZ-38-t0r" eventType="touchUpInside" id="4Lm-8G-HGW"/>
+                                                </connections>
+                                            </button>
+                                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="nn0-LO-M7W">
+                                                <rect key="frame" x="125" y="0.0" width="73" height="34.5"/>
+                                                <state key="normal" title="Button"/>
+                                                <buttonConfiguration key="configuration" style="plain" title="I know">
+                                                    <color key="baseForegroundColor" systemColor="systemGreenColor"/>
+                                                </buttonConfiguration>
+                                                <connections>
+                                                    <action selector="approveButtonAction" destination="BYZ-38-t0r" eventType="touchUpInside" id="8t8-Md-XG7"/>
+                                                </connections>
+                                            </button>
+                                        </subviews>
+                                    </stackView>
+                                </subviews>
+                            </stackView>
+                        </subviews>
                         <viewLayoutGuide key="safeArea" id="6Tk-OE-BBY"/>
                         <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                        <constraints>
+                            <constraint firstItem="cc5-n6-roD" firstAttribute="centerY" secondItem="8bC-Xf-vdC" secondAttribute="centerY" id="d4L-Vy-igj"/>
+                            <constraint firstItem="cc5-n6-roD" firstAttribute="centerX" secondItem="8bC-Xf-vdC" secondAttribute="centerX" id="e6M-97-cle"/>
+                        </constraints>
                     </view>
-                    <tabBarItem key="tabBarItem" title="Item" image="1.calendar" catalog="system" id="x5w-ES-Jix"/>
+                    <tabBarItem key="tabBarItem" title="Item" image="menucard" catalog="system" id="x5w-ES-Jix"/>
+                    <connections>
+                        <outlet property="theWordToDisplay" destination="azo-w8-xOP" id="ak7-P1-JcI"/>
+                    </connections>
                 </viewController>
                 <placeholder placeholderIdentifier="IBFirstResponder" id="dkx-z0-nzr" sceneMemberID="firstResponder"/>
             </objects>
-            <point key="canvasLocation" x="21" y="804"/>
+            <point key="canvasLocation" x="19" y="920"/>
         </scene>
         <!--Item-->
         <scene sceneID="Em4-cp-Qoy">
             <objects>
-                <viewController id="EhM-E4-c9o" sceneMemberID="viewController">
+                <viewController id="EhM-E4-c9o" customClass="SecondViewController" customModule="aFlashcardApp" customModuleProvider="target" sceneMemberID="viewController">
                     <view key="view" contentMode="scaleToFill" id="IaU-ZP-k0e">
-                        <rect key="frame" x="0.0" y="0.0" width="393" height="793"/>
+                        <rect key="frame" x="0.0" y="0.0" width="320" height="558"/>
                         <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
                         <viewLayoutGuide key="safeArea" id="98z-jb-Nzh"/>
                         <color key="backgroundColor" systemColor="systemBackgroundColor"/>
@@ -39,37 +84,37 @@
                 </viewController>
                 <placeholder placeholderIdentifier="IBFirstResponder" id="RUb-hg-sYR" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
             </objects>
-            <point key="canvasLocation" x="844" y="804"/>
+            <point key="canvasLocation" x="849" y="919"/>
         </scene>
         <!--View Controller-->
         <scene sceneID="5bM-6q-eUn">
             <objects>
-                <viewController id="BZ6-Yj-XKC" sceneMemberID="viewController">
+                <viewController id="BZ6-Yj-XKC" customClass="ViewController" customModule="aFlashcardApp" customModuleProvider="target" sceneMemberID="viewController">
                     <view key="view" contentMode="scaleToFill" id="oO9-yF-Ijv">
-                        <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+                        <rect key="frame" x="0.0" y="0.0" width="320" height="568"/>
                         <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
                         <subviews>
                             <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" alignment="center" spacing="53" translatesAutoresizingMaskIntoConstraints="NO" id="hLM-cb-NO2">
-                                <rect key="frame" x="112.00000000000001" y="335.66666666666669" width="169.33333333333337" height="181.00000000000006"/>
+                                <rect key="frame" x="75.5" y="193.5" width="169.5" height="181.5"/>
                                 <subviews>
                                     <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Flashcard App" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="cZ5-CW-5Io">
-                                        <rect key="frame" x="29.999999999999993" y="0.0" width="109.33333333333331" height="20.333333333333332"/>
+                                        <rect key="frame" x="30" y="0.0" width="109.5" height="20.5"/>
                                         <fontDescription key="fontDescription" type="system" pointSize="17"/>
                                         <nil key="textColor"/>
                                         <nil key="highlightedColor"/>
                                     </label>
                                     <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="for learning languages" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="S0y-ko-8sk">
-                                        <rect key="frame" x="0.0" y="73.333333333333314" width="169.33333333333334" height="20.333333333333329"/>
+                                        <rect key="frame" x="0.0" y="73.5" width="169.5" height="20.5"/>
                                         <fontDescription key="fontDescription" type="system" pointSize="17"/>
                                         <nil key="textColor"/>
                                         <nil key="highlightedColor"/>
                                     </label>
                                     <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="5Ks-Me-iFY">
-                                        <rect key="frame" x="56.666666666666657" y="146.66666666666663" width="55.666666666666657" height="34.333333333333343"/>
+                                        <rect key="frame" x="56.5" y="147" width="56" height="34.5"/>
                                         <state key="normal" title="Button"/>
                                         <buttonConfiguration key="configuration" style="plain" title="Join"/>
                                         <connections>
-                                            <segue destination="cfv-11-odr" kind="show" id="ql3-am-0jT"/>
+                                            <segue destination="cfv-11-odr" kind="presentation" id="ql3-am-0jT"/>
                                         </connections>
                                     </button>
                                 </subviews>
@@ -87,10 +132,10 @@
             </objects>
             <point key="canvasLocation" x="-779" y="110"/>
         </scene>
-        <!--Tab Bar Controller-->
+        <!--The MainUI Tab Bar Controller-->
         <scene sceneID="exk-HG-fQE">
             <objects>
-                <tabBarController automaticallyAdjustsScrollViewInsets="NO" id="cfv-11-odr" sceneMemberID="viewController">
+                <tabBarController automaticallyAdjustsScrollViewInsets="NO" id="cfv-11-odr" customClass="TheMainUITabBarController" customModule="aFlashcardApp" customModuleProvider="target" sceneMemberID="viewController">
                     <toolbarItems/>
                     <navigationItem key="navigationItem" id="4Hs-iU-MEw"/>
                     <tabBar key="tabBar" contentMode="scaleToFill" insetsLayoutMarginsFromSafeArea="NO" id="rj7-El-0GA">
@@ -108,10 +153,16 @@
         </scene>
     </scenes>
     <resources>
-        <image name="1.calendar" catalog="system" width="128" height="107"/>
         <image name="gear" catalog="system" width="128" height="122"/>
+        <image name="menucard" catalog="system" width="108" height="128"/>
         <systemColor name="systemBackgroundColor">
             <color white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+        </systemColor>
+        <systemColor name="systemGreenColor">
+            <color red="0.20392156862745098" green="0.7803921568627451" blue="0.34901960784313724" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </systemColor>
+        <systemColor name="systemRedColor">
+            <color red="1" green="0.2196078431372549" blue="0.23529411764705882" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
         </systemColor>
     </resources>
 </document>
